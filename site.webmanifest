@@ -1,0 +1,9 @@
+{
+  "name": "TRS Rack System",
+  "short_name": "TRS Racks",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#071b3a",
+  "icons": []
+}
