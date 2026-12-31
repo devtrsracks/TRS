@@ -2272,7 +2272,6 @@ body{font-family:Manrope,'DM Sans',Arial,sans-serif}
   .footer-grid{grid-template-columns:1.1fr .7fr 1fr 1fr 1fr}
   @media(max-width:900px){.footer-grid{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:680px){.footer-grid{grid-template-columns:1fr}}
-  /* Fix navbar click interception */
 .navbar,
 .nav {
   position: relative !important;
@@ -2305,7 +2304,6 @@ body{font-family:Manrope,'DM Sans',Arial,sans-serif}
   cursor: pointer;
 }
 
-/* Decorative layers must not block clicks */
 .navbar::before,
 .navbar::after,
 .nav::before,
@@ -2317,7 +2315,6 @@ body{font-family:Manrope,'DM Sans',Arial,sans-serif}
   pointer-events: none !important;
 }
 
-/* Keep hero below navbar */
 .hero,
 .hero-section,
 .product-hero {
